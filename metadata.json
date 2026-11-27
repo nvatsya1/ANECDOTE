@@ -1,0 +1,6 @@
+{
+  "name": "Anecdote",
+  "description": "Personal storytelling intelligence platform for organizing real experiences, analyzing narratives, mapping competencies, and preparing authentic behavioral interview answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
